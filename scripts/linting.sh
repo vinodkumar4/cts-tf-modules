@@ -9,7 +9,7 @@ lint () {
     local folder=$1
     cd ${folder} > /dev/null
     echo "Running linter for folder ${folder}"
-    AWS_PROFILE=users_playground tflint .
+    AWS_PROFILE=testdev tflint .
     cd - > /dev/null
 }
 
